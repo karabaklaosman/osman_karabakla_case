@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Browser is taken from config.properties: default.browser (chrome | firefox) -->
+<suite name="Insider One UI Test Suite" verbose="1">
+    <test name="Insider scenario">
+        <classes>
+            <class name="com.osmankarabakla.automation.tests.InsiderScenarioTest"/>
+        </classes>
+    </test>
+</suite>
